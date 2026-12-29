@@ -93,7 +93,7 @@
     <h1>Toofani Launcher Privacy Policy</h1>
     <p class="meta">
       <strong>Toofani Launcher</strong> &middot; <code>com.devazad.toofani_launcher</code><br />
-      Last updated: December 29, 2026
+      Last updated: <time datetime="2026-12-29T10:21Z">December 29, 2026, 10:21 UTC</time>
     </p>
 
     <p>
@@ -101,23 +101,63 @@
       This page explains what data the app uses in simple terms.
     </p>
 
-    <h2>No Account or Personal Info</h2>
+    <h2>No Account Required</h2>
     <p>
-      You do not need to sign up or log in. The app does not ask for your name, email address,
-      phone number or location. Your home screen, app drawer and app search work offline.
+      You do not need to sign up or log in. The app does not ask for your name, email address
+      or phone number. Your home screen, app drawer and app search work offline.
+    </p>
+
+    <h2>Installed Apps</h2>
+    <p>
+      Toofani Launcher reads the names, icons, package identifiers and launcher activities
+      (the entry points Android uses to open apps) of installed apps that Android makes available
+      to it. This can include apps in an active work profile.
+    </p>
+    <p>
+      The launcher processes this information on your device to display apps and let you search
+      for, organize and launch them. It does not intentionally share your list of installed apps
+      with advertisers or send it to external servers.
+    </p>
+
+    <h2>Uninstalling Apps</h2>
+    <p>
+      The launcher uses the <code>REQUEST_DELETE_PACKAGES</code> permission only when you choose
+      <strong>Uninstall</strong>. Android asks you to confirm in a system dialog before it
+      uninstalls the selected app.
+      <strong>Remove from Home</strong> removes the shortcut and leaves the app installed.
     </p>
 
     <h2>Data Saved on Your Device</h2>
     <p>
-      Your home screen pages, app shortcuts, folders, favorites, widgets, hidden apps, custom app
-      order, grid and theme settings, gestures, wallpaper choices and saved photo wallpaper copies
-      are stored <strong>only on your device</strong>. The app also saves the dates needed for the
-      daily wallpaper reward. This data is not sent to our servers and is not included in Android
-      cloud backups or device transfers.
+      The launcher saves your home screen pages, shortcuts, folders, favorites, widget placements,
+      hidden apps, app order, grid, theme, gestures and wallpaper choices on your device. It also
+      caches app names and records the dates when a wallpaper ad was shown and a reward was earned.
+      The launcher does not send this data to the developer&rsquo;s servers. It is configured to
+      exclude this data from Android cloud backups and device transfers.
     </p>
     <p>
-      You can export a layout backup yourself from Settings. That file is saved where you choose
-      and remains there until you delete it.
+      For photo wallpapers, the launcher uses the <strong>Android Photo Picker</strong> or the
+      system file picker on devices without it. The picker grants access only to the image you
+      select. When you apply the wallpaper, the launcher saves a copy on
+      your device and leaves the original unchanged.
+    </p>
+
+    <h2>Backup and Restore</h2>
+    <p>
+      In <strong>Home screen settings &rarr; General</strong>, choose <strong>Back up layout</strong>
+      or <strong>Restore layout</strong>. Android&rsquo;s <strong>Storage Access Framework</strong>
+      opens a file picker so you can choose where to save a local JSON backup or which file to
+      restore. The launcher asks you to confirm before replacing your layout and settings.
+    </p>
+    <p>
+      A backup may include app identifiers, folder names, hidden app preferences, layout positions
+      and launcher settings. It excludes wallpaper images, work-profile content and widget data
+      such as messages or calendar entries. It can retain a widget&rsquo;s provider name, size
+      and position so you can set it up again.
+    </p>
+    <p>
+      <strong>The launcher does not encrypt exported backups.</strong> Anyone who can read the
+      file may see which apps you have hidden. Store it in a secure, private location.
     </p>
 
     <h2>Ads and Google Services</h2>
@@ -129,16 +169,34 @@
       tomorrow.
     </p>
     <p>
-      The app uses <strong>Google Mobile Ads (AdMob)</strong> and <strong>Google User Messaging
-      Platform (UMP)</strong> to show the optional ad and request consent where required by law.
-      Google's advertising SDK may automatically collect and share device and ad data such as your
-      IP address (used to estimate approximate location), ad interactions, diagnostic information
-      and device or account identifiers to show and measure ads and prevent fraud. Ads are only
-      requested after consent allows it.
+      When you choose <strong>Watch ad &amp; apply</strong>, Google&rsquo;s <strong>User Messaging
+      Platform (UMP)</strong> checks your consent status and shows a consent form if required.
+      The launcher requests an ad only when UMP allows it. To review or change your choices, open
+      <strong>Home screen settings &rarr; General &rarr; Ad privacy options</strong>. If no form
+      applies, the launcher tells you. Opening these options does not request an ad.
     </p>
     <p>
-      The app removes Android's Advertising ID permission from its manifest and does not directly
-      access your advertising ID.
+      The launcher uses the <strong>Google Mobile Ads SDK (AdMob)</strong> for the optional ad.
+      Through this SDK, Google may automatically collect and share:
+    </p>
+    <ul>
+      <li>Your IP address, which Google may use to estimate your approximate location.</li>
+      <li>App and ad interactions, such as app launches, taps and video views.</li>
+      <li>Diagnostics, such as crash logs, startup times and reports of the app freezing.</li>
+      <li>Device identifiers and, where applicable, identifiers related to signed-in accounts.</li>
+    </ul>
+    <p>
+      Google uses this information to serve and measure ads, analyze performance and detect fraud.
+      The SDK may also collect the <strong>App Set ID</strong> for analytics and fraud prevention.
+      This ID can be shared by apps from the same developer on one device. The launcher does not
+      use it to personalize or measure ads or link it to personal data or other identifiers for
+      advertising.
+    </p>
+    <p>
+      The <strong>Android Advertising ID</strong> is a separate, resettable identifier for advertising.
+      The launcher removes the Advertising ID permission (<code>AD_ID</code>) from its manifest and
+      does not directly access your Advertising ID. You can reset or delete it in Android&rsquo;s
+      ad privacy settings where available.
     </p>
     <ul>
       <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
@@ -146,21 +204,38 @@
       <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a></li>
     </ul>
 
-    <h2>Permissions</h2>
+    <h2>Data Security and Permissions</h2>
     <p>
-      The app uses <strong>Internet</strong> and <strong>Network State</strong> permissions to load
-      ads and check consent forms. Android's photo picker gives the app access only to a photo or
-      backup file you choose. The app does not access your camera, microphone, contacts, precise
-      location or entire photo library.
+      The launcher keeps its layout, settings and wallpaper copies in Android&rsquo;s app-private
+      storage. Android normally prevents other apps from reading these files. Exported backups
+      are stored separately in the location you choose.
+    </p>
+    <p>
+      The app uses <strong>Internet</strong> and <strong>Network State</strong> permissions for
+      ads and privacy forms. Google encrypts data collected by the Mobile Ads SDK in transit
+      using Transport Layer Security (TLS). The launcher does not request access to your camera,
+      microphone, contacts or device location.
     </p>
 
-    <h2>Delete Your Data</h2>
+    <h2>Data Retention and Deletion</h2>
+    <p>
+      Your saved layout and preferences stay on your device until you change or delete them,
+      clear the launcher&rsquo;s storage or uninstall Toofani Launcher.
+    </p>
     <ul>
-      <li><strong>Reset settings:</strong> Go to <strong>Settings &rarr; Reset launcher settings</strong> in the app. This resets appearance, gestures and preferences while keeping your layout, folders, widgets, hidden apps, favorites and wallpaper.</li>
-      <li><strong>Delete everything:</strong> Clear the app's storage in Android settings or uninstall the app. Exported layout backup files remain wherever you saved them until you delete them.</li>
-      <li><strong>Change ad consent:</strong> Go to <strong>Settings &rarr; Ad privacy options</strong> in the app (shown where required).</li>
-      <li><strong>Reset Advertising ID:</strong> Manage the identifier in your phone's <strong>Settings &rarr; Privacy &rarr; Ads</strong> controls.</li>
+      <li><strong>Reset preferences:</strong> Choose <strong>Home screen settings &rarr; General
+        &rarr; Reset launcher settings</strong> to reset appearance, gestures and preferences while
+        keeping your layout, folders, widgets, hidden apps, favorites and wallpaper.</li>
+      <li><strong>Delete local data:</strong> Clear Toofani Launcher&rsquo;s storage in Android
+        settings or uninstall the launcher. This removes its private files, including saved
+        wallpaper copies.</li>
+      <li><strong>Delete exported backups:</strong> Clearing storage or uninstalling the launcher
+        leaves exported files in place. Use your file manager to delete each copy manually.</li>
     </ul>
+    <p>
+      Google&rsquo;s own privacy policies govern how long Google keeps data it collects and how
+      it deletes that data. See <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">How Google retains data</a>.
+    </p>
 
     <h2>Children&rsquo;s Privacy</h2>
     <p>
